@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "Expo Demo App",
+    "slug": "expo-demo-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#111827"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ttoaistudio.expodemo",
+      "infoPlist": {
+        "NSCameraUsageDescription": "カメラで写真を撮影するために使用します",
+        "NSPhotoLibraryUsageDescription": "写真ライブラリから画像を選択するために使用します",
+        "NSLocationWhenInUseUsageDescription": "現在地を取得するために使用します"
+      }
+    },
+    "android": {
+      "package": "com.ttoaistudio.expodemo",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#111827"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-location",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "写真ライブラリから画像を選択するために使用します",
+          "cameraPermission": "カメラで写真を撮影するために使用します"
+        }
+      ]
+    ]
+  }
+}
